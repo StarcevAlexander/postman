@@ -1,0 +1,5 @@
+npm install -g netlify-cli
+установит глобально сервис для запуска бэка и деплоя его на netlify
+
+netlify dev
+запускает сервер
